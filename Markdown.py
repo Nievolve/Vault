@@ -19,7 +19,7 @@ def Init_Parse(Global_Path, Sub_Path, End_Path):
             print(f"Filen '{l}' not found")
         except Exception as e:
             print(f"{e} : error")
-def Markdown_Parse(Markdown_File):
+def Markdown_Parse(Markdown_File): # Read in list
     pass
     
             

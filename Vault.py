@@ -8,7 +8,6 @@ def List_Subfolder(path):
     subfolders = []
     for subfolder_in_path in os.listdir(path):
         Subfolder = os.path.join(path, subfolder_in_path)
-        # Control for error, make try?
         if os.path.isdir(Subfolder):
             subfolders.append(Subfolder)
     return subfolders

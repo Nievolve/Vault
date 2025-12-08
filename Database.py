@@ -1,5 +1,5 @@
 import sqlite3
-import target
+import Target
 
 def database():
     try:
