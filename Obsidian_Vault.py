@@ -17,13 +17,15 @@ def List_Markdown(path,folder):
     yearPath = os.path.join(path, folder)
     for k in os.listdir(yearPath):
         if k.endswith(".md") and os.path.isfile(os.path.join(yearPath, k)):
-            Year_MarkdownList.append(k)
+            Year_MarkdownList.append([yearPath,k])
+
     return Year_MarkdownList
 
 
 def main():
     All_Subfolder = List_Subfolder(Target.Windows_11_Path)
     Markdown_2025 = List_Markdown(Target.Windows_11_Path,All_Subfolder[2])
-    print(Markdown_2025)
+    for path,note in Markdown_2025:
+        print(path,note)
 if __name__ == "__main__":
     main()
